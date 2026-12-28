@@ -385,4 +385,4 @@ src/main/java/com/ecommerce/project
 
 - GitHub: [@Karansahni18](https://github.com/Karansahni18)
 - Portfolio: [karansahni18.github.io](https://karansahni18.github.io)
-- Project: [karansahni18.github.io](https://github.com/Karansahni18/ShopForge)
+- Project: [karansahni18.github.io](https://roadmap.sh/projects/ecommerce-api)
