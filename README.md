@@ -1,4 +1,4 @@
-# ShopForge: E-Commerce REST API
+# git bra: E-Commerce REST API
 
 ![Java](https://img.shields.io/badge/Java-21-ED8B00?logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-4.1.1-6DB33F?logo=springboot&logoColor=white)
@@ -385,3 +385,4 @@ src/main/java/com/ecommerce/project
 
 - GitHub: [@Karansahni18](https://github.com/Karansahni18)
 - Portfolio: [karansahni18.github.io](https://karansahni18.github.io)
+- Project: [karansahni18.github.io](https://github.com/Karansahni18/ShopForge)
